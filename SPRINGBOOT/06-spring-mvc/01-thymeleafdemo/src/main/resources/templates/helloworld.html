@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+</head>
+<body>
+Hello world of spring!
+<br>
+<br>
+<!-- old version -->
+Student name:<span th:text="${param.studentName}"/>
+<br>
+<!-- using modal data version-->
+Student name:<span th:text="${message}"/>
+</body>
+</html>

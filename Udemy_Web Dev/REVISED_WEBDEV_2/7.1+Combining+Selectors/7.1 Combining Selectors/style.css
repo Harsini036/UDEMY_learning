@@ -1,0 +1,21 @@
+/* Write your code here: */
+
+h1,h2{
+    color: brown;
+}
+
+.box > p{
+    color: blueviolet;
+}
+
+.box ul{
+    color: rgb(255, 140, 0);
+}
+
+li.done{
+    color: green;
+}
+
+ul p.done{
+    font-size: 10px;
+}

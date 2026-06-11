@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=Monoton&family=Quicksand:wght@500;700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Caveat&family=Courgette&family=DM+Serif+Display&family=Lato&family=Libre+Baskerville&family=Montserrat:wght@100;400;900&family=Nunito:wght@200;400&family=PT+Serif+Caption&family=Ubuntu:wght@300&family=Ysabeau+Infant:wght@400;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  width: 100%;
+  min-height: 100%;
+  font-family: "Courgette", cursive;
+  position: relative;
+}
+
+body {
+  font-size: 1.25rem;
+  margin-top: 0;
+  text-align: justify;
+}
+.header {
+  background-color: #618264;
+  color: aliceblue;
+  font-size: 1.25rem;
+  text-align: center;
+  padding: 20px;
+}
+
+.about {
+  padding: 30px;
+  text-align: center;
+}
+.about h2 {
+  color: #79ac78;
+  margin: 10px;
+}
+.about p {
+  line-height: 1.5;
+  font-size: 1.2rem;
+}
+
+.btn {
+  background-color: #618264;
+  color: aliceblue;
+  padding: 15px 30px;
+  border-radius: 40%;
+  margin: 10px;
+  font-size: 1.25rem;
+}
+
+.btn1 {
+  color: #618264;
+  background-color: aliceblue;
+  padding: 15px 30px;
+  border-radius: 40%;
+  margin: 10px;
+  font-size: 1.25rem;
+}
+
+.notes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  background-color: #ffffff;
+  padding: 50px;
+  column-gap: 50px;
+  row-gap: 50px;
+  margin-bottom: 40px;
+}
+.note {
+  background-color: #cbe8cc;
+  border: 1px solid #070707;
+  color: #010101;
+  padding: 15px;
+  font-size: 1.2rem;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 5px 5px #325333;
+}
+
+.note p,
+h3 {
+  margin: 10px;
+}
+
+.closeNote {
+  background-color: #325333;
+  color: #cbe8cc;
+  padding: 3px;
+  font-size: 1.3rem;
+  font-family: "Courgette", cursive;
+  border-radius: 50%;
+}
+
+.closeNote1 {
+  color: #325333;
+  background-color: #cbe8cc;
+  padding: 10px;
+  font-size: 1.5rem;
+  font-family: "Courgette", cursive;
+  border-radius: 50%;
+}
+div.center {
+  text-align: center;
+  margin-bottom: 8%;
+}
+
+div.right {
+  text-align: right;
+}
+
+.compose {
+  text-align: center;
+  width: 60%;
+  margin: 2% 20%;
+  background-color: #618264;
+  color: rgb(255, 255, 255);
+  padding: 2%;
+  border-radius: 30px;
+  margin-bottom: 8%;
+}
+
+.compose h3 {
+  color: #d0e7d2;
+}
+.footer {
+  background-color: #d0e7d2;
+  text-align: center;
+  font-size: 1.1rem;
+  color: black;
+  font-weight: 700;
+  padding: 1.2rem 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  margin-top: 30px;
+}
+
+input[type="text"],
+textarea {
+  width: 50%;
+  border-color: #325333;
+  padding: 30px;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  input[type="text"],
+  textarea {
+    font-size: 1.1rem;
+  }
+
+  .note {
+    font-size: 1.1rem;
+  }
+
+  .btn1 {
+    font-size: 1.2rem;
+  }
+}

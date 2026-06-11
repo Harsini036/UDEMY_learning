@@ -1,0 +1,68 @@
+.order {
+  border-radius: 50px;
+  display: flex;
+  width: 70%;
+  margin: 0 15%;
+  flex-direction: column;
+  min-height: 30vh;
+  padding: 1rem;
+  border: 2px solid black;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  margin-bottom: 10%;
+}
+
+.order-item {
+  display: flex;
+  width: 60%;
+  margin: 1% 20%;
+  justify-content: space-around;
+}
+
+.order-item p.heading {
+  font-weight: bold;
+  font-family: "Nova Square", sans-serif;
+  font-size: 1.2rem;
+}
+.order-item p {
+  font-family: "Nova Square", sans-serif;
+  font-size: 1rem;
+}
+
+.container3 {
+  margin: 10% 15%;
+  text-align: center;
+}
+
+.container3 h2 {
+  font-family: "Nova Square", sans-serif;
+  text-align: center;
+  color: darkcyan;
+}
+
+.order-btn {
+  padding: 0.5rem 1rem;
+  background-color: rgb(12, 100, 38);
+  color: aliceblue;
+  border-radius: 30px;
+  margin: 20px;
+}
+
+.order-btn:hover {
+  background-color: rgb(7, 62, 7);
+}
+
+@media (max-width: 1000px) {
+  .container3 {
+    margin: 16% 10%;
+  }
+}
+
+@media (max-width: 500px) {
+  .container3 {
+    margin: 20% 4%;
+  }
+
+  .order-item p {
+    font-size: 0.8rem;
+  }
+}

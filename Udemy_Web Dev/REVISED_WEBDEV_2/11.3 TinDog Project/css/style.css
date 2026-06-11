@@ -1,0 +1,172 @@
+.gradient-background {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+body{
+  margin: 0px;
+}
+hr{
+ 
+    border: dotted #ef8172 10PX;
+    border-style:dotted none none none;
+    width: 8%;
+    margin : 100px auto;
+    
+
+}
+
+footer{
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+}
+/************************* section id ********/
+
+#title{
+  padding-top: 10px;
+  text-align: center;
+  padding-left: 16%;
+  padding-right: 16%;
+  padding-bottom: 0px;
+  
+}
+#features{
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+#testimonial{
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+
+}
+
+#testmonial h2{
+  font-weight: 600;
+  color: #000000;
+  font-size: 2.5rem;
+  
+}
+#testimonial > div>img{
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  height: 150px;
+  width: 150px;
+}
+
+#footer{
+  color: #000000;
+  margin:0px auto;
+}
+
+#footer a{
+  color: #000000;
+}
+
+
+
+
+/***************************************************/
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  background-color: #ff4c68;
+  margin-right: 20px;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+
+.heading-title{
+  font-family: 'Montserrat', sans-serif;
+  padding: 15% 0%;
+  text-align: left;
+  /* display: flex;
+  flex-direction: column;
+  height: auto;
+  justify-content: center;
+  align-items: center; */
+}
+
+.heading-title > h1{
+  font-weight: 900;
+  color: black;
+  font-size: 2.5rem;
+  text-align: left;
+}
+
+.display-4{
+  font-weight: 600;
+  color: #17a2b8;
+  font-size: 2.5rem;
+  
+}
+.final_card{
+  background-color: #17a2b8;
+}
+
+.fa-brands{
+  padding-right: 5px;
+  
+}
+.btn-light{
+  margin-right: 10px;
+}
+
+
+.title-img{
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+
+.title-img > img{
+  margin-bottom: 0px;
+}
+
+
+
+.test-images{
+  margin: 10px 0px;
+}
+
+.mb-5,.py-5{
+  margin-bottom: 0px !important;
+}
+
+
+.footer-brand{
+  margin: 20px;
+}
+/*************************/
+@media (max-width : 500px){
+  .heading-title > h1{
+    text-align: center;
+  }
+  .heading-title > button{
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+}
+
+
+

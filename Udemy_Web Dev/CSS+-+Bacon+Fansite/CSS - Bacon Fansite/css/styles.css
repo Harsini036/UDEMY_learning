@@ -1,0 +1,40 @@
+/**********  TAG SELECTORS ********/
+
+h1{
+    color: red;
+    font-size: 50px;
+}
+img:hover{
+    background-color: rgb(21, 80, 112);
+}
+
+h1:hover{
+   background-color: chocolate;
+}
+p:hover{
+    background-color: thistle;
+}
+
+
+/**********  CLASS SELECTORS ********/
+.pizza{
+    background-color: cadetblue;
+}
+.pineapple{
+    background-color: chocolate;
+}
+.circular{
+    border-radius: 100%;
+}
+
+
+
+/**********  ID SELECTORS ********/
+#heading{
+    background-color: cadetblue;
+    color: brown;
+}
+
+#big{
+    color: aqua;
+}

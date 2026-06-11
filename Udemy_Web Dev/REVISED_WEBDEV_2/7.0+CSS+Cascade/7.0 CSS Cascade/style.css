@@ -1,0 +1,22 @@
+/* Don't change the existing CSS. */
+#outer-box{
+  border: 10px solid palevioletred;
+  
+}
+.inner-box p{
+  color: rgb(211, 107, 107);
+}
+.box {
+  background-color: rgb(56, 56, 101);
+  padding: 10px;
+}
+
+.inner-box{
+  background-color: black;
+  padding-left: 15px;
+}
+p {
+  color: yellow;
+  margin: 0;
+  padding: 0;
+}

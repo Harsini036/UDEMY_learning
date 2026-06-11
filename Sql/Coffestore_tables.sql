@@ -1,0 +1,25 @@
+create database test1;
+use test1;
+
+create table addresses(
+	id int,
+    house_number int,
+    city varchar(20),
+    postcode varchar(7)
+);
+
+create table people(
+	id int,
+    f_name varchar(20),
+    l_name varchar(20),
+    address_id int 
+);
+
+create table pets(
+	id int,
+    name varchar(20),
+    species varchar(20),
+    owner_id int
+);
+
+show tables;

@@ -1,0 +1,12 @@
+export const DASHBOARD = "/";
+export const LOGIN = "/login";
+export const SIGN_UP = "/signup";
+export const PROFILE = "/";
+export const CART = "/cart";
+export const NOT_FOUND = "/not-found";
+export const SEARCH = "/search";
+export const COURSES = "/courses";
+export const COURSE = "/courses/:name";
+export const TECH_COURSE = "/tech-courses";
+export const NON_TECH_COURSE = "/non-tech-courses";
+export const ORDER = "/order";

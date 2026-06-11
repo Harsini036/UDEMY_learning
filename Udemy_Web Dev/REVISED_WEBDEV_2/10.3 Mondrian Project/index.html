@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    .flex-cont{
+      
+      display: flex;
+      justify-content: center;
+      height: 95vh;
+      align-items: center;
+      
+    }
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+    .container{
+      background-color: #060605;
+      display: grid;
+      grid-template: 414px 130px 155px 20px/ 320px 198px 153px 50px;
+      gap: 9px;
+      
+    }
+
+    .red{
+      background-color: rgb(202, 35, 35);
+      
+    }
+
+    .white1,.white2,.white3,.white4,.white5{
+      background-color: rgb(228, 238, 248);
+    }
+
+    .white1{
+      grid-column: span 3;
+    }
+
+    .white2{
+      grid-column: span 1;
+      grid-row: span 2;
+    }
+    .white3{
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+
+
+    .blue{
+      background-color: rgb(9, 9, 122);
+      grid-column: span 1;
+      border: 1px solid black;
+      
+    }
+    .white4{
+      grid-column: span 1;
+      grid-row: span 2;
+    }
+
+    .white5{
+      grid-row: span 1;
+      grid-column: span 1;
+    }
+
+    .yellow{
+      background-color: rgb(236, 219, 62);
+      grid-row: span 1;
+      grid-column: span 1;
+    }
+
+    .grey{
+      background-color: #5c5c52;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Write your HTML here -->
+  <div class="flex-cont">
+  <div class="container">
+    <div class="item red"></div>
+    <div class="item white1"></div>
+    <div class="item white2"></div>
+    <div class="item white3"></div>
+    <div class="item blue"></div>
+    <div class="item white4"></div>
+    <div class="white5"></div>
+    <div class="item yellow"></div>
+    <div class="grey"></div>
+    
+  </div>
+</div>
+</body>
+
+</html>

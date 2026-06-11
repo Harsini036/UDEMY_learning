@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        .hide{
+            visibility: hidden;
+        }
+        button{
+            position: absolute;
+        }
+    </style>
+</head>
+<body onload="alert('hello');">
+    <img id="image1" src="./images/dog-img.jpg" alt="">
+    <button onclick="hide()">Click here to hide img</button>
+    <script type="text/javascript">
+        function hide(){
+            document.getElementById("image1").classList.toggle("hide");
+        }
+
+    </script>
+</body>
+</html>

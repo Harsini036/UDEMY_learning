@@ -1,0 +1,85 @@
+body{
+    background-color: #322653;
+    font-family: cursive;
+}
+p{
+    font-size: large;
+    color: aliceblue;
+}
+.end{
+    text-align: right;
+    font-size: smaller;
+}
+input{
+    background-color: #9288F8;
+    border: none;
+    color: aliceblue;
+}
+input[type="text"] {
+    text-align: center;
+    height: 60px;
+    top: 10px;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    font-weight: 200;
+    width: 313px;
+    font-weight: 500;
+}
+.strikethrough:checked + .strikeThis {
+    text-decoration: line-through
+}
+.item {
+    min-height: 70px;
+   
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f1f1f1;
+    margin-bottom: 10px;
+}
+.item p{
+    font-size: larger;
+    margin-left: 10px;
+}
+.button1 {
+    min-height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border-color: transparent;
+    background-color: #22005de8;
+    color: #fff;
+    font-size: 30px;
+    border-width: 0;
+}
+.btn1{
+    margin: 10px;
+}
+.main{
+    margin-top: 40px;
+    font-size: x-large;
+    color: aliceblue;
+    background-color: #9288F8;
+    padding: 10px;
+    text-align: center;
+}
+
+.x1{
+    margin-right: 3px;
+}
+
+.container{     
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    /*justify-content: center;*/
+    flex-wrap: nowrap;
+    align-content: center;
+    height: 100vh;
+    width: 40%;
+}
+.heading{
+    background-color: #8062D6;
+    font-size: xx-large;
+    padding: 10px 20px;
+    text-align: center;
+}

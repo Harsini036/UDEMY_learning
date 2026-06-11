@@ -1,0 +1,56 @@
+package pkg4;
+
+import java.util.HashSet;
+//section 4 - to check if a linked list is circular
+public class CircularLinkedList {
+    static Node head;
+    static class Node{
+        private int data;
+        Node nextNode;
+
+        public int getData() {
+            return data;
+        }
+
+        public void setData(int data) {
+            this.data = data;
+        }
+
+
+    }
+
+    static Node newNode(int data){
+        Node current = new Node();
+        current.setData(data);
+        current.nextNode=null;
+        return current;
+    }
+
+    static void printList(){
+        Node current = head;
+        while(current!=null){
+            System.out.print(current.getData()+" ");
+            current = current.nextNode;
+        }
+    }
+
+    static boolean isCircular(){
+
+    }
+
+    public static void main(String args[]){
+        CircularLinkedList cl = new CircularLinkedList();
+        head = newNode(20);
+        head.nextNode = newNode(30);
+        head.nextNode.nextNode = newNode(40);
+        head.nextNode.nextNode.nextNode = newNode(50);
+        boolean result;
+        result = isCircular();
+        cl.printList();
+    }
+
+
+}
+
+
+

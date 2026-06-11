@@ -1,0 +1,41 @@
+<%- include("header.ejs") %>
+<% const weekday = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]; %>
+<body>
+    <div class="container">
+        <h1><p class="heading">You Weather Friend ☔☀🌙 - <%= weekday[new Date().getDay()]%>, <%= new Date().getFullYear()%></p></h1>
+        <% if(locals.tempdata && locals.winddata){ %>
+            <div class="row">
+
+                <div class="col-lg-3 col-md-12 x">
+                    <h2>Temperature Related Info</h2><br>
+                    <p><b>Current Temperature :</b> <%= tempdata.temp %></p><br>
+                    <p><b>Max Temperature :</b> <%= tempdata.temp_max %> </p><br>
+                    <p><b>Min Temperature :</b> <%= tempdata.temp_min %> </p><br>
+                </div>
+                <div class="col-lg-3 col-md-12 y">
+                    <h2>Pressure Info</h2><br>
+                    <p><b>Pressure :</b> <%= tempdata.pressure %></p>
+                </div>
+                <div class="col-lg-3 col-md-12 y">
+                    <h2>Humidity Info</h2><br>
+                    <p><b>Humidity :</b> <%= tempdata.humidity %></p>
+                </div>
+                <!-- <div class="col-lg-3 col-md-6 y">
+                    <h2>Wind related Info</h2><br>
+                    <p>Wind speed : <%= winddata.speed%></p>
+                </div> -->
+            </div>
+
+            <% } else{ %>
+                <div class="main">
+                    <h2>Click below to get the weather updates!</h2>
+                        <form action="/submit" method="POST">
+                            <button type="submit" value="ok" class="button1">Click For Weather Updates</button>
+                         </form>
+            </div>
+
+<%} %>
+        
+</body>
+<%- include("footer.ejs") %>
+

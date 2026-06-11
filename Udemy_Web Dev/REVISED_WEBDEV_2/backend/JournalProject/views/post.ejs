@@ -1,0 +1,8 @@
+<%-include("partials/header.ejs") %>
+
+ <% if(locals.postData){  %>
+            <h1><%= postData.title %></h1>
+            <p><%= postData.content %></p>
+        
+        <% }  %>
+<%-include("partials/footer.ejs") %>

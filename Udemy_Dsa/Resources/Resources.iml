@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Assignment03" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Chapter4Code" isTestSource="false" packagePrefix="chapter4" />
+      <sourceFolder url="file://$MODULE_DIR$/Chapter7Code" isTestSource="false" packagePrefix="chapter7" />
+      <sourceFolder url="file://$MODULE_DIR$/Chapter8Code" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Chapter9 Code" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

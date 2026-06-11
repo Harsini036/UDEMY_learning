@@ -1,0 +1,33 @@
+<%- include("partials/header.ejs") %>
+<% const weekday = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]; %>
+<% const todolist = []; %>
+<body>
+    <div class="container">
+        <p class="heading">To Do List - <%= weekday[new Date().getDay()]%>, <%= new Date().getFullYear()%></p>
+        <div class="main">
+            <div class="item">
+                        <input name="packersOff" class="strikethrough" value="1" type="checkbox">
+                        <label for="packersOff" class="strikeThis"> <p> Do something </p> </label>
+            </div>
+            
+             <% if(locals.data){ %>
+                    
+                    <% for(let i=0;i<data.length;i++){ %>
+                        
+                            <div class="item"><input type="checkbox">   <p class="strikethrough"><%= data[i] %></p></div>
+                        
+                        <% } %>
+                    
+                <% } %>
+                <form action="/submit" method="POST">
+                    <input type="text" placeholder="Add item" name="item">
+                    <button type="submit" value="ok" class="button1">+</button>
+                   <!--<input type="submit" value="OK">--> 
+                 </form>
+        </div>
+        
+    </div>
+</body>
+<%- include("partials/footer.ejs") %>
+*************************
+<link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.5/css/bootstrap.min.css" rel="stylesheet"/>
